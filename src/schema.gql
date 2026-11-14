@@ -1,0 +1,49 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+type GetCategoryGqlDto {
+  _id: ID!
+  name: String!
+}
+
+type GetProductDto {
+  _id: ID!
+  name: String!
+  description: String!
+  categoryId: GetCategoryGqlDto!
+}
+
+type CartDto {
+  _id: ID
+  createdBy: ID
+  createdAt: DateTime
+  updatedAt: DateTime
+  products: [CartProductDto!]
+}
+
+"""
+A date-time string at UTC, such as 2019-12-03T09:54:33Z, compliant with the date-time format.
+"""
+scalar DateTime
+
+type CartProductDto {
+  productId: ID
+  quantity: Int
+}
+
+type Query {
+  """welcome GraphQL"""
+  welcome(name: String!, email: String!): String!
+  getproducts(page: Int, limit: Int, size: Int): [GetProductDto!]!
+  getAllCarts: [CartDto!]!
+}
+
+type Mutation {
+  createCart(products: [CreateCartProductDto!]!): CartDto!
+}
+
+input CreateCartProductDto {
+  productId: ID!
+  quantity: Int! = 1
+}
