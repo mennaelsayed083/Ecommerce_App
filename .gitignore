@@ -5,6 +5,8 @@
 /build
 /.env.dev
 /.env.prod
+/uploads
+/dist
 # TypeScript build cache
 *.tsbuildinfo
 
