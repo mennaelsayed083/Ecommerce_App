@@ -25,7 +25,5 @@ export class GetCategoryGqlDto {
     @Field(() => String)
     name: string;
 
-//     @Field(() => String, { nullable: true })
-//     image?: string;
 
 }

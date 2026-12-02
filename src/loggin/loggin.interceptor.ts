@@ -8,13 +8,7 @@ export class LogginInterceptor implements NestInterceptor {
     const now = Date.now()
     return next.handle().pipe(
 
-      // tap(
-      //   ()=>{
-      //     console.log('after controller');
-      //     console.log(`exection time ${Date.now() -now}ms `);
-          
-      //   }
-      // )
+   
 
       map(
         (data)=>{

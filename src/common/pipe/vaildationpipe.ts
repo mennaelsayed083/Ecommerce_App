@@ -26,6 +26,6 @@ import { PipeTransform, Injectable, ArgumentMetadata, BadRequestException } from
                 }
             })
         }
-        return result.data; // body info
+        return result.data; 
     }
     }

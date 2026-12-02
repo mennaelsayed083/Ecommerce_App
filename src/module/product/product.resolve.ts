@@ -41,9 +41,5 @@ export class ProductResolver {
         return products
     }
 
-    // @Mutation(() => String)
-    // welcomeMutation():string {
-    //     return "Welcome";
-    // }
-
+ 
 }
